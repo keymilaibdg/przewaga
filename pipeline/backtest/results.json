@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-18T11:58:15Z",
+ "generated_at": "2026-12-01T06:43:55Z",
  "football": {
   "xi_grid": {
    "0.001": 1.01023,
@@ -62,7 +62,7 @@
      }
     },
     "rows_tune": 3984,
-    "rows_hold": 960,
+    "rows_hold": 1000,
     "seasons": [
      "2019",
      "2020",
@@ -238,7 +238,7 @@
      "h2h": {
       "market": "h2h",
       "n_tune": 1992,
-      "n_hold": 480,
+      "n_hold": 500,
       "weight": 0.0,
       "weight_curve": {
        "0.0": 0.95654,
@@ -276,15 +276,15 @@
        "rps_blend": 0.19641014385728262
       },
       "hold": {
-       "logloss_model": 1.0439713966022457,
-       "logloss_market": 1.0154965829482507,
-       "logloss_blend": 1.0154965829482507,
-       "brier_model": 0.6194372889575668,
-       "brier_market": 0.6096498290788136,
-       "brier_blend": 0.6096498290788136,
-       "rps_model": 0.2112121978015192,
-       "rps_market": 0.20556417607597618,
-       "rps_blend": 0.20556417607597618
+       "logloss_model": 1.0454033818084714,
+       "logloss_market": 1.0212064082392167,
+       "logloss_blend": 1.0212064082392167,
+       "brier_model": 0.6211901242450091,
+       "brier_market": 0.6137912290527274,
+       "brier_blend": 0.6137912290527274,
+       "rps_model": 0.21167959708518777,
+       "rps_market": 0.20720999696315726,
+       "rps_blend": 0.20720999696315726
       },
       "boot": {
        "delta": 0.0,
@@ -299,34 +299,34 @@
         "count": 30
        },
        {
-        "predicted": 0.16114825250019946,
-        "observed": 0.1564625850340136,
-        "count": 147
+        "predicted": 0.161173466667125,
+        "observed": 0.15333333333333332,
+        "count": 150
        },
        {
-        "predicted": 0.255341589912355,
-        "observed": 0.28376068376068375,
-        "count": 585
+        "predicted": 0.2550694390555253,
+        "observed": 0.28548123980424145,
+        "count": 613
        },
        {
-        "predicted": 0.344612107457111,
-        "observed": 0.2979452054794521,
-        "count": 292
+        "predicted": 0.34470809396859226,
+        "observed": 0.3006535947712418,
+        "count": 306
        },
        {
-        "predicted": 0.4437982250253652,
+        "predicted": 0.4438951659849096,
         "observed": 0.42857142857142855,
-        "count": 182
+        "count": 189
        },
        {
-        "predicted": 0.5436204942552952,
-        "observed": 0.5321100917431193,
-        "count": 109
+        "predicted": 0.5444920061793577,
+        "observed": 0.5258620689655172,
+        "count": 116
        },
        {
-        "predicted": 0.6389054964967672,
-        "observed": 0.6714285714285714,
-        "count": 70
+        "predicted": 0.6389877773732731,
+        "observed": 0.6619718309859155,
+        "count": 71
        }
       ],
       "calib_blend": [
@@ -336,39 +336,39 @@
         "count": 28
        },
        {
-        "predicted": 0.16063167713901014,
-        "observed": 0.17647058823529413,
-        "count": 204
+        "predicted": 0.16028774039296034,
+        "observed": 0.1848341232227488,
+        "count": 211
        },
        {
-        "predicted": 0.2547403287873538,
-        "observed": 0.2791461412151067,
-        "count": 609
+        "predicted": 0.25439153017666166,
+        "observed": 0.27856025039123633,
+        "count": 639
        },
        {
-        "predicted": 0.3475794648233419,
-        "observed": 0.3526315789473684,
-        "count": 190
+        "predicted": 0.34773300634502197,
+        "observed": 0.35384615384615387,
+        "count": 195
        },
        {
-        "predicted": 0.4474122868207055,
-        "observed": 0.40993788819875776,
-        "count": 161
+        "predicted": 0.44798000953263245,
+        "observed": 0.4166666666666667,
+        "count": 168
        },
        {
-        "predicted": 0.5471170883318933,
-        "observed": 0.43846153846153846,
-        "count": 130
+        "predicted": 0.5465252777506314,
+        "observed": 0.42962962962962964,
+        "count": 135
        },
        {
-        "predicted": 0.642612784162061,
-        "observed": 0.6883116883116883,
-        "count": 77
+        "predicted": 0.6421318398710785,
+        "observed": 0.6707317073170732,
+        "count": 82
        },
        {
-        "predicted": 0.7442236085935542,
-        "observed": 0.7096774193548387,
-        "count": 31
+        "predicted": 0.7429791994413577,
+        "observed": 0.6875,
+        "count": 32
        }
       ],
       "sim_hold": {
@@ -389,7 +389,7 @@
      "totals": {
       "market": "totals",
       "n_tune": 1992,
-      "n_hold": 480,
+      "n_hold": 500,
       "weight": 0.0,
       "weight_curve": {
        "0.0": 0.67278,
@@ -424,12 +424,12 @@
        "brier_blend": 0.4800351150600667
       },
       "hold": {
-       "logloss_model": 0.7076380783963337,
-       "logloss_market": 0.6904252936115204,
-       "logloss_blend": 0.6904252936115204,
-       "brier_model": 0.5114329344522939,
-       "brier_market": 0.49695561410330524,
-       "brier_blend": 0.49695561410330524
+       "logloss_model": 0.7067407801631812,
+       "logloss_market": 0.6903509189019894,
+       "logloss_blend": 0.6903509189019894,
+       "brier_model": 0.5106665482269886,
+       "brier_market": 0.49687415451213063,
+       "brier_blend": 0.49687415451213063
       },
       "boot": {
        "delta": 0.0,
@@ -439,46 +439,46 @@
       },
       "calib_raw": [
        {
-        "predicted": 0.36225963940036415,
-        "observed": 0.46794871794871795,
-        "count": 156
+        "predicted": 0.36266297748219495,
+        "observed": 0.4634146341463415,
+        "count": 164
        },
        {
-        "predicted": 0.45044865100694514,
-        "observed": 0.42105263157894735,
-        "count": 304
+        "predicted": 0.4508131311761386,
+        "observed": 0.4240506329113924,
+        "count": 316
        },
        {
-        "predicted": 0.5495513489930549,
-        "observed": 0.5789473684210527,
-        "count": 304
+        "predicted": 0.5491868688238614,
+        "observed": 0.5759493670886076,
+        "count": 316
        },
        {
-        "predicted": 0.6377403605996358,
-        "observed": 0.532051282051282,
-        "count": 156
+        "predicted": 0.6373370225178051,
+        "observed": 0.5365853658536586,
+        "count": 164
        }
       ],
       "calib_blend": [
        {
-        "predicted": 0.36752493819291576,
-        "observed": 0.43564356435643564,
-        "count": 101
+        "predicted": 0.3675877037240251,
+        "observed": 0.4392523364485981,
+        "count": 107
        },
        {
-        "predicted": 0.4539805098953821,
-        "observed": 0.4673913043478261,
-        "count": 368
+        "predicted": 0.45411076815964124,
+        "observed": 0.4607329842931937,
+        "count": 382
        },
        {
-        "predicted": 0.5448020432764534,
-        "observed": 0.5317460317460317,
-        "count": 378
+        "predicted": 0.5447185881709619,
+        "observed": 0.5382653061224489,
+        "count": 392
        },
        {
-        "predicted": 0.6324750618070842,
-        "observed": 0.5643564356435643,
-        "count": 101
+        "predicted": 0.6324122962759748,
+        "observed": 0.5607476635514018,
+        "count": 107
        }
       ],
       "sim_hold": {
@@ -553,7 +553,7 @@
      }
     },
     "rows_tune": 4020,
-    "rows_hold": 998,
+    "rows_hold": 1036,
     "seasons": [
      "2019",
      "2020",
@@ -729,7 +729,7 @@
      "h2h": {
       "market": "h2h",
       "n_tune": 2010,
-      "n_hold": 499,
+      "n_hold": 518,
       "weight": 0.0,
       "weight_curve": {
        "0.0": 0.96937,
@@ -767,15 +767,15 @@
        "rps_blend": 0.19141851454340142
       },
       "hold": {
-       "logloss_model": 0.9776674227167034,
-       "logloss_market": 0.9521574716389378,
-       "logloss_blend": 0.9521574716389378,
-       "brier_model": 0.579008445835958,
-       "brier_market": 0.5637983797268082,
-       "brier_blend": 0.5637983797268082,
-       "rps_model": 0.1993191777009304,
-       "rps_market": 0.19206102554085375,
-       "rps_blend": 0.19206102554085375
+       "logloss_model": 0.9816400875957424,
+       "logloss_market": 0.9566177536394145,
+       "logloss_blend": 0.9566177536394145,
+       "brier_model": 0.5814711405632477,
+       "brier_market": 0.566024222933028,
+       "brier_blend": 0.566024222933028,
+       "rps_model": 0.20139460615499297,
+       "rps_market": 0.19422548592316427,
+       "rps_blend": 0.19422548592316427
       },
       "boot": {
        "delta": 0.0,
@@ -785,81 +785,81 @@
       },
       "calib_raw": [
        {
-        "predicted": 0.06755473686318537,
-        "observed": 0.06,
-        "count": 50
+        "predicted": 0.067865704301993,
+        "observed": 0.0784313725490196,
+        "count": 51
        },
        {
-        "predicted": 0.15557611119800924,
-        "observed": 0.11616161616161616,
-        "count": 198
+        "predicted": 0.15576261839079564,
+        "observed": 0.11428571428571428,
+        "count": 210
        },
        {
-        "predicted": 0.2519216889029976,
-        "observed": 0.2836624775583483,
-        "count": 557
+        "predicted": 0.25200462095280424,
+        "observed": 0.28596187175043325,
+        "count": 577
        },
        {
-        "predicted": 0.3437137883068111,
-        "observed": 0.3175182481751825,
-        "count": 274
+        "predicted": 0.34367896327047864,
+        "observed": 0.3202846975088968,
+        "count": 281
        },
        {
-        "predicted": 0.44487673999372906,
-        "observed": 0.398876404494382,
-        "count": 178
+        "predicted": 0.44563249996360604,
+        "observed": 0.3891891891891892,
+        "count": 185
        },
        {
-        "predicted": 0.544079169379714,
-        "observed": 0.5420560747663551,
-        "count": 107
+        "predicted": 0.5436310240979436,
+        "observed": 0.5405405405405406,
+        "count": 111
        },
        {
-        "predicted": 0.6443653060206961,
-        "observed": 0.6790123456790124,
-        "count": 81
+        "predicted": 0.6444454989256891,
+        "observed": 0.6785714285714286,
+        "count": 84
        },
        {
-        "predicted": 0.752784744897251,
-        "observed": 0.7714285714285715,
-        "count": 35
+        "predicted": 0.751450485496219,
+        "observed": 0.7631578947368421,
+        "count": 38
        }
       ],
       "calib_blend": [
        {
-        "predicted": 0.07279183398637076,
-        "observed": 0.03508771929824561,
-        "count": 57
+        "predicted": 0.0722945330012363,
+        "observed": 0.04838709677419355,
+        "count": 62
        },
        {
-        "predicted": 0.1578289792193739,
-        "observed": 0.14948453608247422,
-        "count": 194
+        "predicted": 0.1573158108200986,
+        "observed": 0.15270935960591134,
+        "count": 203
        },
        {
-        "predicted": 0.26058422093672756,
-        "observed": 0.24524714828897337,
-        "count": 526
+        "predicted": 0.26055479626208644,
+        "observed": 0.24817518248175183,
+        "count": 548
        },
        {
-        "predicted": 0.33924680899552584,
-        "observed": 0.3433734939759036,
-        "count": 332
+        "predicted": 0.33931848195335834,
+        "observed": 0.34328358208955223,
+        "count": 335
        },
        {
-        "predicted": 0.4448798215468135,
-        "observed": 0.4682080924855491,
-        "count": 173
+        "predicted": 0.44529281464417086,
+        "observed": 0.4530386740331492,
+        "count": 181
        },
        {
-        "predicted": 0.5472944450987874,
-        "observed": 0.51,
-        "count": 100
+        "predicted": 0.5472473951337369,
+        "observed": 0.5196078431372549,
+        "count": 102
        },
        {
-        "predicted": 0.6482852564988458,
-        "observed": 0.6730769230769231,
-        "count": 52
+        "predicted": 0.6473201731694169,
+        "observed": 0.6607142857142857,
+        "count": 56
        },
        {
         "predicted": 0.7535131618495283,
@@ -885,7 +885,7 @@
      "totals": {
       "market": "totals",
       "n_tune": 2010,
-      "n_hold": 499,
+      "n_hold": 518,
       "weight": 0.0,
       "weight_curve": {
        "0.0": 0.67066,
@@ -920,12 +920,12 @@
        "brier_blend": 0.4778646229584867
       },
       "hold": {
-       "logloss_model": 0.6807489771630074,
-       "logloss_market": 0.6644853206563327,
-       "logloss_blend": 0.6644853206563327,
-       "brier_model": 0.48848909343578734,
-       "brier_market": 0.4725770292526137,
-       "brier_blend": 0.4725770292526137
+       "logloss_model": 0.6783075997694057,
+       "logloss_market": 0.6611195359861987,
+       "logloss_blend": 0.6611195359861987,
+       "brier_model": 0.4862717068251042,
+       "brier_market": 0.46949856737902984,
+       "brier_blend": 0.46949856737902984
       },
       "boot": {
        "delta": 0.0,
@@ -935,66 +935,66 @@
       },
       "calib_raw": [
        {
-        "predicted": 0.2622568513119556,
-        "observed": 0.34615384615384615,
-        "count": 78
+        "predicted": 0.26167636911762515,
+        "observed": 0.34177215189873417,
+        "count": 79
        },
        {
-        "predicted": 0.35094628158175134,
-        "observed": 0.379746835443038,
-        "count": 158
+        "predicted": 0.35099020416808396,
+        "observed": 0.38181818181818183,
+        "count": 165
        },
        {
-        "predicted": 0.4553208764161667,
-        "observed": 0.532,
-        "count": 250
+        "predicted": 0.4551730448603029,
+        "observed": 0.528957528957529,
+        "count": 259
        },
        {
-        "predicted": 0.5446791235838332,
-        "observed": 0.468,
-        "count": 250
+        "predicted": 0.5448269551396971,
+        "observed": 0.47104247104247104,
+        "count": 259
        },
        {
-        "predicted": 0.6490537184182487,
-        "observed": 0.620253164556962,
-        "count": 158
+        "predicted": 0.649009795831916,
+        "observed": 0.6181818181818182,
+        "count": 165
        },
        {
-        "predicted": 0.7377431486880445,
-        "observed": 0.6538461538461539,
-        "count": 78
+        "predicted": 0.738323630882375,
+        "observed": 0.6582278481012658,
+        "count": 79
        }
       ],
       "calib_blend": [
        {
-        "predicted": 0.26291810760682227,
-        "observed": 0.23076923076923078,
-        "count": 39
+        "predicted": 0.26316326869368317,
+        "observed": 0.20930232558139536,
+        "count": 43
        },
        {
-        "predicted": 0.35412036809369063,
-        "observed": 0.373134328358209,
-        "count": 134
+        "predicted": 0.354267694667106,
+        "observed": 0.3722627737226277,
+        "count": 137
        },
        {
-        "predicted": 0.4537660488643036,
-        "observed": 0.434375,
-        "count": 320
+        "predicted": 0.4538490565951177,
+        "observed": 0.4350453172205438,
+        "count": 331
        },
        {
-        "predicted": 0.5451062937909233,
-        "observed": 0.5640243902439024,
-        "count": 328
+        "predicted": 0.5450618355959175,
+        "observed": 0.5634218289085545,
+        "count": 339
        },
        {
-        "predicted": 0.6458796319063095,
-        "observed": 0.6268656716417911,
-        "count": 134
+        "predicted": 0.6457323053328939,
+        "observed": 0.6277372262773723,
+        "count": 137
        },
        {
-        "predicted": 0.7370818923931778,
-        "observed": 0.7692307692307693,
-        "count": 39
+        "predicted": 0.7368367313063168,
+        "observed": 0.7906976744186046,
+        "count": 43
        }
       ],
       "sim_hold": {
@@ -1069,7 +1069,7 @@
      }
     },
     "rows_tune": 3224,
-    "rows_hold": 774,
+    "rows_hold": 810,
     "seasons": [
      "2019",
      "2020",
@@ -1245,7 +1245,7 @@
      "h2h": {
       "market": "h2h",
       "n_tune": 1612,
-      "n_hold": 387,
+      "n_hold": 405,
       "weight": 0.0,
       "weight_curve": {
        "0.0": 0.97982,
@@ -1283,15 +1283,15 @@
        "rps_blend": 0.1984081140824317
       },
       "hold": {
-       "logloss_model": 1.0189702731429777,
-       "logloss_market": 0.9550136640052065,
-       "logloss_blend": 0.9550136640052065,
-       "brier_model": 0.5928891183339373,
-       "brier_market": 0.5648485126949842,
-       "brier_blend": 0.5648485126949842,
-       "rps_model": 0.2039420752045028,
-       "rps_market": 0.19313506380829418,
-       "rps_blend": 0.19313506380829418
+       "logloss_model": 1.0265154629370965,
+       "logloss_market": 0.9617434666628885,
+       "logloss_blend": 0.9617434666628885,
+       "brier_model": 0.5989083617982318,
+       "brier_market": 0.5693403952593595,
+       "brier_blend": 0.5693403952593595,
+       "rps_model": 0.20518167443532054,
+       "rps_market": 0.1936462284911332,
+       "rps_blend": 0.1936462284911332
       },
       "boot": {
        "delta": 0.0,
@@ -1301,39 +1301,39 @@
       },
       "calib_raw": [
        {
-        "predicted": 0.06070662409329327,
-        "observed": 0.2127659574468085,
-        "count": 47
+        "predicted": 0.06029407270089844,
+        "observed": 0.22,
+        "count": 50
        },
        {
-        "predicted": 0.1601975158892674,
-        "observed": 0.1566265060240964,
-        "count": 166
+        "predicted": 0.16031056526065,
+        "observed": 0.16279069767441862,
+        "count": 172
        },
        {
-        "predicted": 0.25134835856038046,
-        "observed": 0.2331002331002331,
-        "count": 429
+        "predicted": 0.25021994659517616,
+        "observed": 0.23333333333333334,
+        "count": 450
        },
        {
-        "predicted": 0.34465850158991307,
-        "observed": 0.3631578947368421,
-        "count": 190
+        "predicted": 0.34487077266580685,
+        "observed": 0.36548223350253806,
+        "count": 197
        },
        {
-        "predicted": 0.450828432193625,
-        "observed": 0.44776119402985076,
-        "count": 134
+        "predicted": 0.45044559583893884,
+        "observed": 0.4492753623188406,
+        "count": 138
        },
        {
-        "predicted": 0.5495414442092108,
-        "observed": 0.5340909090909091,
-        "count": 88
+        "predicted": 0.5486098189444014,
+        "observed": 0.5208333333333334,
+        "count": 96
        },
        {
-        "predicted": 0.6386541046039875,
-        "observed": 0.7049180327868853,
-        "count": 61
+        "predicted": 0.6376243439644765,
+        "observed": 0.703125,
+        "count": 64
        },
        {
         "predicted": 0.7460374868564299,
@@ -1343,44 +1343,44 @@
       ],
       "calib_blend": [
        {
-        "predicted": 0.07269519719116369,
-        "observed": 0.06976744186046512,
-        "count": 43
+        "predicted": 0.07226337836784448,
+        "observed": 0.0851063829787234,
+        "count": 47
        },
        {
-        "predicted": 0.1598909286057284,
-        "observed": 0.12738853503184713,
-        "count": 157
+        "predicted": 0.16008550853289802,
+        "observed": 0.12804878048780488,
+        "count": 164
        },
        {
-        "predicted": 0.25119774409179757,
-        "observed": 0.25054945054945055,
-        "count": 455
+        "predicted": 0.2506107371563812,
+        "observed": 0.2505263157894737,
+        "count": 475
        },
        {
-        "predicted": 0.3478864084952997,
-        "observed": 0.2947976878612717,
-        "count": 173
+        "predicted": 0.3481666202510117,
+        "observed": 0.3,
+        "count": 180
        },
        {
-        "predicted": 0.4465633850479915,
-        "observed": 0.4965986394557823,
-        "count": 147
+        "predicted": 0.44652854288495547,
+        "observed": 0.5,
+        "count": 152
        },
        {
-        "predicted": 0.5484248615679678,
-        "observed": 0.5903614457831325,
-        "count": 83
+        "predicted": 0.5486834769445383,
+        "observed": 0.5681818181818182,
+        "count": 88
        },
        {
-        "predicted": 0.6497009459482936,
-        "observed": 0.7457627118644068,
-        "count": 59
+        "predicted": 0.6489195607623895,
+        "observed": 0.7580645161290323,
+        "count": 62
        },
        {
-        "predicted": 0.7513453572533548,
-        "observed": 0.75,
-        "count": 28
+        "predicted": 0.752613939825217,
+        "observed": 0.7333333333333333,
+        "count": 30
        }
       ],
       "sim_hold": {
@@ -1401,7 +1401,7 @@
      "totals": {
       "market": "totals",
       "n_tune": 1612,
-      "n_hold": 387,
+      "n_hold": 405,
       "weight": 0.0,
       "weight_curve": {
        "0.0": 0.65289,
@@ -1436,12 +1436,12 @@
        "brier_blend": 0.46097271170431675
       },
       "hold": {
-       "logloss_model": 0.6700779986320864,
-       "logloss_market": 0.6291681785974107,
-       "logloss_blend": 0.6291681785974107,
-       "brier_model": 0.4722040968427268,
-       "brier_market": 0.43963373884077783,
-       "brier_blend": 0.43963373884077783
+       "logloss_model": 0.6790461286144942,
+       "logloss_market": 0.6326986113064885,
+       "logloss_blend": 0.6326986113064885,
+       "brier_model": 0.4784558858940793,
+       "brier_market": 0.4423116839174822,
+       "brier_blend": 0.4423116839174822
       },
       "boot": {
        "delta": 0.0,
@@ -1451,66 +1451,66 @@
       },
       "calib_raw": [
        {
-        "predicted": 0.2612032601629894,
-        "observed": 0.28125,
-        "count": 64
+        "predicted": 0.2601294823810907,
+        "observed": 0.30434782608695654,
+        "count": 69
        },
        {
-        "predicted": 0.3559718645565404,
-        "observed": 0.4266666666666667,
-        "count": 150
+        "predicted": 0.35553284108352234,
+        "observed": 0.4155844155844156,
+        "count": 154
        },
        {
-        "predicted": 0.44954467008186716,
-        "observed": 0.40939597315436244,
-        "count": 149
+        "predicted": 0.4487793707678917,
+        "observed": 0.40384615384615385,
+        "count": 156
        },
        {
-        "predicted": 0.5504553299181328,
-        "observed": 0.5906040268456376,
-        "count": 149
+        "predicted": 0.5512206292321082,
+        "observed": 0.5961538461538461,
+        "count": 156
        },
        {
-        "predicted": 0.6440281354434596,
-        "observed": 0.5733333333333334,
-        "count": 150
+        "predicted": 0.6444671589164777,
+        "observed": 0.5844155844155844,
+        "count": 154
        },
        {
-        "predicted": 0.7387967398370106,
-        "observed": 0.71875,
-        "count": 64
+        "predicted": 0.7398705176189093,
+        "observed": 0.6956521739130435,
+        "count": 69
        }
       ],
       "calib_blend": [
        {
-        "predicted": 0.2624351091390202,
-        "observed": 0.20754716981132076,
-        "count": 53
+        "predicted": 0.2628118459807679,
+        "observed": 0.22413793103448276,
+        "count": 58
        },
        {
-        "predicted": 0.35727329881565434,
-        "observed": 0.30538922155688625,
-        "count": 167
+        "predicted": 0.3573100294862413,
+        "observed": 0.3050847457627119,
+        "count": 177
        },
        {
-        "predicted": 0.4484345623378795,
-        "observed": 0.4713375796178344,
-        "count": 157
+        "predicted": 0.44828017159325145,
+        "observed": 0.46540880503144655,
+        "count": 159
        },
        {
-        "predicted": 0.5502915523118022,
-        "observed": 0.535031847133758,
-        "count": 157
+        "predicted": 0.5504619667715285,
+        "observed": 0.5408805031446541,
+        "count": 159
        },
        {
-        "predicted": 0.6424723755820578,
-        "observed": 0.6904761904761905,
-        "count": 168
+        "predicted": 0.6424501392187376,
+        "observed": 0.6910112359550562,
+        "count": 178
        },
        {
-        "predicted": 0.7375648908609798,
-        "observed": 0.7924528301886793,
-        "count": 53
+        "predicted": 0.737188154019232,
+        "observed": 0.7758620689655172,
+        "count": 58
        }
       ],
       "sim_hold": {
@@ -1573,7 +1573,7 @@
      }
     },
     "rows_tune": 1553,
-    "rows_hold": 430,
+    "rows_hold": 439,
     "seasons": [
      "2019",
      "2020",
@@ -1748,7 +1748,7 @@
      "h2h": {
       "market": "h2h",
       "n_tune": 1553,
-      "n_hold": 430,
+      "n_hold": 439,
       "weight": 0.0,
       "weight_curve": {
        "0.0": 1.02975,
@@ -1786,15 +1786,15 @@
        "rps_blend": 0.21121161062069405
       },
       "hold": {
-       "logloss_model": 1.0804989085186303,
-       "logloss_market": 1.044866974245127,
-       "logloss_blend": 1.044866974245127,
-       "brier_model": 0.6444659957909237,
-       "brier_market": 0.628355651438635,
-       "brier_blend": 0.628355651438635,
-       "rps_model": 0.22503402427376032,
-       "rps_market": 0.21795701324006342,
-       "rps_blend": 0.21795701324006342
+       "logloss_model": 1.0801631017237434,
+       "logloss_market": 1.0465117046103392,
+       "logloss_blend": 1.0465117046103392,
+       "brier_model": 0.644285294744994,
+       "brier_market": 0.6294179187856046,
+       "brier_blend": 0.6294179187856046,
+       "rps_model": 0.2255679666495962,
+       "rps_market": 0.21922923375718015,
+       "rps_blend": 0.21922923375718015
       },
       "boot": {
        "delta": 0.0,
@@ -1804,24 +1804,24 @@
       },
       "calib_raw": [
        {
-        "predicted": 0.1639343671438183,
-        "observed": 0.26548672566371684,
-        "count": 113
+        "predicted": 0.16395006104712664,
+        "observed": 0.2719298245614035,
+        "count": 114
        },
        {
-        "predicted": 0.25650178965100495,
-        "observed": 0.27476635514018694,
-        "count": 535
+        "predicted": 0.2565115453602024,
+        "observed": 0.27155963302752295,
+        "count": 545
        },
        {
-        "predicted": 0.3426700547503189,
-        "observed": 0.3003533568904594,
-        "count": 283
+        "predicted": 0.34244750819783865,
+        "observed": 0.2979452054794521,
+        "count": 292
        },
        {
-        "predicted": 0.4467066520178527,
-        "observed": 0.41237113402061853,
-        "count": 194
+        "predicted": 0.44651208092252076,
+        "observed": 0.425,
+        "count": 200
        },
        {
         "predicted": 0.5442287952811754,
@@ -1829,36 +1829,36 @@
         "count": 94
        },
        {
-        "predicted": 0.6396689620105728,
-        "observed": 0.5111111111111111,
-        "count": 45
+        "predicted": 0.638884184083973,
+        "observed": 0.5,
+        "count": 46
        }
       ],
       "calib_blend": [
        {
-        "predicted": 0.1680471546377118,
-        "observed": 0.23076923076923078,
-        "count": 78
+        "predicted": 0.16812576566435564,
+        "observed": 0.24050632911392406,
+        "count": 79
        },
        {
-        "predicted": 0.2611005455413887,
-        "observed": 0.24361158432708688,
-        "count": 587
+        "predicted": 0.26106634597925854,
+        "observed": 0.24166666666666667,
+        "count": 600
        },
        {
-        "predicted": 0.34371007885048105,
-        "observed": 0.3624161073825503,
-        "count": 298
+        "predicted": 0.3442247749559066,
+        "observed": 0.3639344262295082,
+        "count": 305
        },
        {
-        "predicted": 0.44700588308675415,
-        "observed": 0.4405940594059406,
-        "count": 202
+        "predicted": 0.44691009088882705,
+        "observed": 0.44660194174757284,
+        "count": 206
        },
        {
-        "predicted": 0.5439169031251684,
-        "observed": 0.6022727272727273,
-        "count": 88
+        "predicted": 0.5442822165647787,
+        "observed": 0.5888888888888889,
+        "count": 90
        },
        {
         "predicted": 0.6366173849647299,
@@ -1898,7 +1898,7 @@
      "2025",
      "2026"
     ],
-    "matches": 2760,
+    "matches": 2780,
     "source": "football-data.co.uk, kurs średni przed meczem",
     "buckets": [
      {
@@ -1949,122 +1949,122 @@
      {
       "from": 1.35,
       "to": 1.45,
-      "n": 210,
+      "n": 211,
       "wins": 145,
-      "winRate": 0.6905,
-      "winRateLow": 0.625,
-      "winRateHigh": 0.7491,
+      "winRate": 0.6872,
+      "winRateLow": 0.6218,
+      "winRateHigh": 0.7459,
       "avgPrice": 1.393,
       "implied": 0.7183,
-      "fair": 0.6913,
-      "roiAvg": -0.0379,
-      "roiBest": -0.0111,
-      "roiTaxed": -0.1533
+      "fair": 0.6914,
+      "roiAvg": -0.0424,
+      "roiBest": -0.0158,
+      "roiTaxed": -0.1573
      },
      {
       "from": 1.45,
       "to": 1.6,
-      "n": 291,
-      "wins": 198,
-      "winRate": 0.6804,
-      "winRateLow": 0.6248,
-      "winRateHigh": 0.7313,
+      "n": 296,
+      "wins": 200,
+      "winRate": 0.6757,
+      "winRateLow": 0.6204,
+      "winRateHigh": 0.7265,
       "avgPrice": 1.521,
       "implied": 0.6581,
-      "fair": 0.6337,
-      "roiAvg": 0.0329,
-      "roiBest": 0.0614,
-      "roiTaxed": -0.0911
+      "fair": 0.6338,
+      "roiAvg": 0.0255,
+      "roiBest": 0.0538,
+      "roiTaxed": -0.0976
      },
      {
       "from": 1.6,
       "to": 1.8,
-      "n": 427,
-      "wins": 237,
-      "winRate": 0.555,
-      "winRateLow": 0.5076,
-      "winRateHigh": 0.6015,
+      "n": 430,
+      "wins": 238,
+      "winRate": 0.5535,
+      "winRateLow": 0.5062,
+      "winRateHigh": 0.5998,
       "avgPrice": 1.694,
-      "implied": 0.5911,
-      "fair": 0.5689,
-      "roiAvg": -0.0569,
-      "roiBest": -0.0308,
-      "roiTaxed": -0.1701
+      "implied": 0.5909,
+      "fair": 0.5687,
+      "roiAvg": -0.0595,
+      "roiBest": -0.0334,
+      "roiTaxed": -0.1723
      },
      {
       "from": 1.8,
       "to": 2.1,
-      "n": 543,
-      "wins": 263,
-      "winRate": 0.4843,
-      "winRateLow": 0.4426,
-      "winRateHigh": 0.5263,
+      "n": 550,
+      "wins": 265,
+      "winRate": 0.4818,
+      "winRateLow": 0.4403,
+      "winRateHigh": 0.5236,
       "avgPrice": 1.943,
-      "implied": 0.5157,
-      "fair": 0.496,
-      "roiAvg": -0.0625,
-      "roiBest": -0.0338,
-      "roiTaxed": -0.175
+      "implied": 0.5156,
+      "fair": 0.4959,
+      "roiAvg": -0.0672,
+      "roiBest": -0.0387,
+      "roiTaxed": -0.1792
      },
      {
       "from": 2.1,
       "to": 2.6,
-      "n": 850,
-      "wins": 351,
-      "winRate": 0.4129,
-      "winRateLow": 0.3803,
-      "winRateHigh": 0.4464,
-      "avgPrice": 2.334,
+      "n": 854,
+      "wins": 355,
+      "winRate": 0.4157,
+      "winRateLow": 0.3831,
+      "winRateHigh": 0.4491,
+      "avgPrice": 2.335,
       "implied": 0.43,
-      "fair": 0.4123,
-      "roiAvg": -0.0359,
-      "roiBest": -0.0034,
-      "roiTaxed": -0.1516
+      "fair": 0.4122,
+      "roiAvg": -0.0294,
+      "roiBest": 0.0034,
+      "roiTaxed": -0.1459
      },
      {
       "from": 2.6,
       "to": 3.5,
-      "n": 1726,
-      "wins": 530,
-      "winRate": 0.3071,
-      "winRateLow": 0.2858,
-      "winRateHigh": 0.3292,
+      "n": 1735,
+      "wins": 531,
+      "winRate": 0.3061,
+      "winRateLow": 0.2848,
+      "winRateHigh": 0.3281,
       "avgPrice": 3.13,
       "implied": 0.322,
-      "fair": 0.3076,
-      "roiAvg": -0.0432,
-      "roiBest": -0.0035,
-      "roiTaxed": -0.158
+      "fair": 0.3075,
+      "roiAvg": -0.0463,
+      "roiBest": -0.0068,
+      "roiTaxed": -0.1608
      },
      {
       "from": 3.5,
       "to": 6.0,
-      "n": 2935,
-      "wins": 672,
-      "winRate": 0.229,
-      "winRateLow": 0.2141,
-      "winRateHigh": 0.2445,
-      "avgPrice": 4.274,
-      "implied": 0.2392,
+      "n": 2963,
+      "wins": 681,
+      "winRate": 0.2298,
+      "winRateLow": 0.215,
+      "winRateHigh": 0.2453,
+      "avgPrice": 4.273,
+      "implied": 0.2393,
       "fair": 0.2272,
-      "roiAvg": -0.0413,
-      "roiBest": 0.0084,
-      "roiTaxed": -0.1563
+      "roiAvg": -0.0378,
+      "roiBest": 0.0121,
+      "roiTaxed": -0.1533
      },
      {
       "from": 6.0,
       "to": 51.0,
-      "n": 963,
-      "wins": 105,
-      "winRate": 0.109,
-      "winRateLow": 0.0909,
-      "winRateHigh": 0.1303,
-      "avgPrice": 9.609,
-      "implied": 0.1182,
-      "fair": 0.111,
-      "roiAvg": -0.082,
-      "roiBest": 0.0079,
-      "roiTaxed": -0.1921
+      "n": 966,
+      "wins": 106,
+      "winRate": 0.1097,
+      "winRateLow": 0.0915,
+      "winRateHigh": 0.131,
+      "avgPrice": 9.599,
+      "implied": 0.1183,
+      "fair": 0.1111,
+      "roiAvg": -0.0784,
+      "roiBest": 0.012,
+      "roiTaxed": -0.189
      }
     ]
    },
@@ -2079,23 +2079,38 @@
      "2025",
      "2026"
     ],
-    "matches": 2779,
+    "matches": 2798,
     "source": "football-data.co.uk, kurs średni przed meczem",
     "buckets": [
      {
+      "from": 1.01,
+      "to": 1.15,
+      "n": 20,
+      "wins": 18,
+      "winRate": 0.9,
+      "winRateLow": 0.699,
+      "winRateHigh": 0.9721,
+      "avgPrice": 1.114,
+      "implied": 0.898,
+      "fair": 0.8685,
+      "roiAvg": 0.0015,
+      "roiBest": 0.0215,
+      "roiTaxed": -0.1187
+     },
+     {
       "from": 1.15,
       "to": 1.25,
-      "n": 95,
-      "wins": 80,
-      "winRate": 0.8421,
-      "winRateLow": 0.7557,
-      "winRateHigh": 0.9019,
+      "n": 98,
+      "wins": 83,
+      "winRate": 0.8469,
+      "winRateLow": 0.7627,
+      "winRateHigh": 0.905,
       "avgPrice": 1.199,
-      "implied": 0.8346,
-      "fair": 0.8014,
-      "roiAvg": 0.0095,
-      "roiBest": 0.0329,
-      "roiTaxed": -0.1117
+      "implied": 0.8348,
+      "fair": 0.8019,
+      "roiAvg": 0.015,
+      "roiBest": 0.0387,
+      "roiTaxed": -0.1068
      },
      {
       "from": 1.25,
@@ -2130,107 +2145,107 @@
      {
       "from": 1.45,
       "to": 1.6,
-      "n": 245,
-      "wins": 173,
-      "winRate": 0.7061,
-      "winRateLow": 0.6463,
-      "winRateHigh": 0.7596,
+      "n": 249,
+      "wins": 175,
+      "winRate": 0.7028,
+      "winRateLow": 0.6433,
+      "winRateHigh": 0.7561,
       "avgPrice": 1.518,
       "implied": 0.6591,
-      "fair": 0.635,
-      "roiAvg": 0.0716,
-      "roiBest": 0.104,
-      "roiTaxed": -0.057
+      "fair": 0.6349,
+      "roiAvg": 0.0664,
+      "roiBest": 0.0987,
+      "roiTaxed": -0.0615
      },
      {
       "from": 1.6,
       "to": 1.8,
-      "n": 418,
-      "wins": 235,
-      "winRate": 0.5622,
-      "winRateLow": 0.5143,
-      "winRateHigh": 0.609,
+      "n": 419,
+      "wins": 236,
+      "winRate": 0.5632,
+      "winRateLow": 0.5154,
+      "winRateHigh": 0.61,
       "avgPrice": 1.694,
       "implied": 0.5909,
-      "fair": 0.5689,
-      "roiAvg": -0.0491,
-      "roiBest": -0.0201,
-      "roiTaxed": -0.1632
+      "fair": 0.5688,
+      "roiAvg": -0.0472,
+      "roiBest": -0.0182,
+      "roiTaxed": -0.1616
      },
      {
       "from": 1.8,
       "to": 2.1,
-      "n": 563,
-      "wins": 288,
-      "winRate": 0.5115,
-      "winRateLow": 0.4703,
-      "winRateHigh": 0.5526,
+      "n": 567,
+      "wins": 289,
+      "winRate": 0.5097,
+      "winRateLow": 0.4686,
+      "winRateHigh": 0.5506,
       "avgPrice": 1.947,
-      "implied": 0.5147,
+      "implied": 0.5148,
       "fair": 0.4947,
-      "roiAvg": -0.0051,
-      "roiBest": 0.0257,
-      "roiTaxed": -0.1245
+      "roiAvg": -0.0089,
+      "roiBest": 0.0217,
+      "roiTaxed": -0.1278
      },
      {
       "from": 2.1,
       "to": 2.6,
-      "n": 963,
-      "wins": 417,
-      "winRate": 0.433,
-      "winRateLow": 0.4021,
-      "winRateHigh": 0.4645,
-      "avgPrice": 2.34,
-      "implied": 0.4289,
-      "fair": 0.4097,
-      "roiAvg": 0.0066,
-      "roiBest": 0.0421,
-      "roiTaxed": -0.1142
+      "n": 969,
+      "wins": 419,
+      "winRate": 0.4324,
+      "winRateLow": 0.4015,
+      "winRateHigh": 0.4638,
+      "avgPrice": 2.339,
+      "implied": 0.429,
+      "fair": 0.4098,
+      "roiAvg": 0.0052,
+      "roiBest": 0.0406,
+      "roiTaxed": -0.1154
      },
      {
       "from": 2.6,
       "to": 3.5,
-      "n": 2642,
-      "wins": 797,
-      "winRate": 0.3017,
-      "winRateLow": 0.2845,
-      "winRateHigh": 0.3194,
-      "avgPrice": 3.122,
-      "implied": 0.3222,
-      "fair": 0.3071,
-      "roiAvg": -0.0626,
-      "roiBest": -0.022,
-      "roiTaxed": -0.1751
+      "n": 2656,
+      "wins": 802,
+      "winRate": 0.302,
+      "winRateLow": 0.2848,
+      "winRateHigh": 0.3197,
+      "avgPrice": 3.123,
+      "implied": 0.3221,
+      "fair": 0.307,
+      "roiAvg": -0.0615,
+      "roiBest": -0.0208,
+      "roiTaxed": -0.1741
      },
      {
       "from": 3.5,
       "to": 6.0,
-      "n": 2383,
-      "wins": 496,
-      "winRate": 0.2081,
-      "winRateLow": 0.1923,
+      "n": 2397,
+      "wins": 499,
+      "winRate": 0.2082,
+      "winRateLow": 0.1924,
       "winRateHigh": 0.2249,
       "avgPrice": 4.321,
       "implied": 0.2367,
-      "fair": 0.2227,
-      "roiAvg": -0.124,
-      "roiBest": -0.0725,
-      "roiTaxed": -0.2291
+      "fair": 0.2226,
+      "roiAvg": -0.1239,
+      "roiBest": -0.0724,
+      "roiTaxed": -0.229
      },
      {
       "from": 6.0,
       "to": 51.0,
-      "n": 735,
-      "wins": 65,
-      "winRate": 0.0884,
-      "winRateLow": 0.07,
-      "winRateHigh": 0.1112,
-      "avgPrice": 8.903,
-      "implied": 0.1227,
-      "fair": 0.1131,
-      "roiAvg": -0.2737,
-      "roiBest": -0.2065,
-      "roiTaxed": -0.3609
+      "n": 745,
+      "wins": 67,
+      "winRate": 0.0899,
+      "winRateLow": 0.0714,
+      "winRateHigh": 0.1126,
+      "avgPrice": 8.911,
+      "implied": 0.1226,
+      "fair": 0.1129,
+      "roiAvg": -0.2521,
+      "roiBest": -0.1853,
+      "roiTaxed": -0.3418
      }
     ]
    },
@@ -2245,23 +2260,23 @@
      "2025",
      "2026"
     ],
-    "matches": 2223,
+    "matches": 2241,
     "source": "football-data.co.uk, kurs średni przed meczem",
     "buckets": [
      {
       "from": 1.01,
       "to": 1.15,
-      "n": 50,
+      "n": 51,
       "wins": 42,
-      "winRate": 0.84,
-      "winRateLow": 0.7149,
-      "winRateHigh": 0.9166,
+      "winRate": 0.8235,
+      "winRateLow": 0.6975,
+      "winRateHigh": 0.9043,
       "avgPrice": 1.102,
-      "implied": 0.9076,
-      "fair": 0.8735,
-      "roiAvg": -0.0742,
-      "roiBest": -0.051,
-      "roiTaxed": -0.1853
+      "implied": 0.9082,
+      "fair": 0.8743,
+      "roiAvg": -0.0924,
+      "roiBest": -0.0696,
+      "roiTaxed": -0.2013
      },
      {
       "from": 1.15,
@@ -2281,17 +2296,17 @@
      {
       "from": 1.25,
       "to": 1.35,
-      "n": 110,
-      "wins": 77,
-      "winRate": 0.7,
-      "winRateLow": 0.6088,
-      "winRateHigh": 0.7777,
-      "avgPrice": 1.296,
-      "implied": 0.7722,
-      "fair": 0.7409,
-      "roiAvg": -0.0932,
-      "roiBest": -0.0674,
-      "roiTaxed": -0.202
+      "n": 112,
+      "wins": 78,
+      "winRate": 0.6964,
+      "winRateLow": 0.6059,
+      "winRateHigh": 0.7739,
+      "avgPrice": 1.295,
+      "implied": 0.7726,
+      "fair": 0.7414,
+      "roiAvg": -0.098,
+      "roiBest": -0.0724,
+      "roiTaxed": -0.2063
      },
      {
       "from": 1.35,
@@ -2311,107 +2326,107 @@
      {
       "from": 1.45,
       "to": 1.6,
-      "n": 220,
-      "wins": 137,
-      "winRate": 0.6227,
-      "winRateLow": 0.5571,
-      "winRateHigh": 0.6842,
+      "n": 223,
+      "wins": 140,
+      "winRate": 0.6278,
+      "winRateLow": 0.5627,
+      "winRateHigh": 0.6886,
       "avgPrice": 1.521,
       "implied": 0.6579,
       "fair": 0.6317,
-      "roiAvg": -0.0549,
-      "roiBest": -0.0255,
-      "roiTaxed": -0.1683
+      "roiAvg": -0.0473,
+      "roiBest": -0.0179,
+      "roiTaxed": -0.1616
      },
      {
       "from": 1.6,
       "to": 1.8,
-      "n": 315,
-      "wins": 181,
-      "winRate": 0.5746,
-      "winRateLow": 0.5194,
-      "winRateHigh": 0.628,
+      "n": 319,
+      "wins": 182,
+      "winRate": 0.5705,
+      "winRateLow": 0.5157,
+      "winRateHigh": 0.6237,
       "avgPrice": 1.698,
-      "implied": 0.5896,
+      "implied": 0.5895,
       "fair": 0.5662,
-      "roiAvg": -0.0247,
-      "roiBest": 0.0052,
-      "roiTaxed": -0.1418
+      "roiAvg": -0.0317,
+      "roiBest": -0.002,
+      "roiTaxed": -0.1479
      },
      {
       "from": 1.8,
       "to": 2.1,
-      "n": 460,
-      "wins": 207,
-      "winRate": 0.45,
-      "winRateLow": 0.4051,
-      "winRateHigh": 0.4957,
+      "n": 464,
+      "wins": 209,
+      "winRate": 0.4504,
+      "winRateLow": 0.4058,
+      "winRateHigh": 0.4959,
       "avgPrice": 1.949,
-      "implied": 0.5141,
-      "fair": 0.4933,
-      "roiAvg": -0.1262,
-      "roiBest": -0.0992,
-      "roiTaxed": -0.2311
+      "implied": 0.514,
+      "fair": 0.4932,
+      "roiAvg": -0.1252,
+      "roiBest": -0.0982,
+      "roiTaxed": -0.2302
      },
      {
       "from": 2.1,
       "to": 2.6,
-      "n": 781,
-      "wins": 319,
-      "winRate": 0.4085,
-      "winRateLow": 0.3745,
-      "winRateHigh": 0.4433,
+      "n": 785,
+      "wins": 321,
+      "winRate": 0.4089,
+      "winRateLow": 0.375,
+      "winRateHigh": 0.4437,
       "avgPrice": 2.338,
-      "implied": 0.4293,
-      "fair": 0.4098,
-      "roiAvg": -0.0506,
-      "roiBest": -0.0172,
-      "roiTaxed": -0.1645
+      "implied": 0.4292,
+      "fair": 0.4097,
+      "roiAvg": -0.0492,
+      "roiBest": -0.0158,
+      "roiTaxed": -0.1633
      },
      {
       "from": 2.6,
       "to": 3.5,
-      "n": 1263,
-      "wins": 397,
-      "winRate": 0.3143,
-      "winRateLow": 0.2893,
-      "winRateHigh": 0.3405,
-      "avgPrice": 3.101,
-      "implied": 0.3252,
-      "fair": 0.309,
-      "roiAvg": -0.0289,
-      "roiBest": 0.0154,
-      "roiTaxed": -0.1454
+      "n": 1271,
+      "wins": 399,
+      "winRate": 0.3139,
+      "winRateLow": 0.289,
+      "winRateHigh": 0.34,
+      "avgPrice": 3.1,
+      "implied": 0.3253,
+      "fair": 0.3091,
+      "roiAvg": -0.0306,
+      "roiBest": 0.0136,
+      "roiTaxed": -0.1469
      },
      {
       "from": 3.5,
       "to": 6.0,
-      "n": 2479,
-      "wins": 577,
-      "winRate": 0.2328,
-      "winRateLow": 0.2165,
-      "winRateHigh": 0.2498,
-      "avgPrice": 4.218,
+      "n": 2501,
+      "wins": 582,
+      "winRate": 0.2327,
+      "winRateLow": 0.2166,
+      "winRateHigh": 0.2497,
+      "avgPrice": 4.219,
       "implied": 0.2419,
-      "fair": 0.2292,
-      "roiAvg": -0.0446,
-      "roiBest": 0.008,
-      "roiTaxed": -0.1592
+      "fair": 0.2291,
+      "roiAvg": -0.0449,
+      "roiBest": 0.0076,
+      "roiTaxed": -0.1595
      },
      {
       "from": 6.0,
       "to": 51.0,
-      "n": 726,
-      "wins": 80,
-      "winRate": 0.1102,
-      "winRateLow": 0.0894,
-      "winRateHigh": 0.1351,
-      "avgPrice": 9.624,
-      "implied": 0.1184,
-      "fair": 0.1102,
-      "roiAvg": -0.0313,
-      "roiBest": 0.077,
-      "roiTaxed": -0.1475
+      "n": 732,
+      "wins": 82,
+      "winRate": 0.112,
+      "winRateLow": 0.0912,
+      "winRateHigh": 0.1369,
+      "avgPrice": 9.634,
+      "implied": 0.1183,
+      "fair": 0.11,
+      "roiAvg": -0.0132,
+      "roiBest": 0.095,
+      "roiTaxed": -0.1316
      }
     ]
    },
@@ -2426,7 +2441,7 @@
      "2025",
      "2026"
     ],
-    "matches": 2190,
+    "matches": 2199,
     "source": "football-data.co.uk, kurs średni przed meczem (zamknięcie)",
     "buckets": [
      {
@@ -2477,77 +2492,77 @@
      {
       "from": 1.6,
       "to": 1.8,
-      "n": 289,
+      "n": 291,
       "wins": 163,
-      "winRate": 0.564,
-      "winRateLow": 0.5064,
-      "winRateHigh": 0.62,
+      "winRate": 0.5601,
+      "winRateLow": 0.5027,
+      "winRateHigh": 0.616,
       "avgPrice": 1.699,
       "implied": 0.5893,
-      "fair": 0.5591,
-      "roiAvg": -0.0437,
-      "roiBest": -0.0001,
-      "roiTaxed": -0.1585
+      "fair": 0.5592,
+      "roiAvg": -0.0503,
+      "roiBest": -0.007,
+      "roiTaxed": -0.1643
      },
      {
       "from": 1.8,
       "to": 2.1,
-      "n": 562,
-      "wins": 269,
-      "winRate": 0.4786,
-      "winRateLow": 0.4376,
+      "n": 564,
+      "wins": 270,
+      "winRate": 0.4787,
+      "winRateLow": 0.4378,
       "winRateHigh": 0.52,
       "avgPrice": 1.949,
       "implied": 0.5139,
-      "fair": 0.4868,
-      "roiAvg": -0.0719,
-      "roiBest": -0.0268,
-      "roiTaxed": -0.1833
+      "fair": 0.4867,
+      "roiAvg": -0.0718,
+      "roiBest": -0.0267,
+      "roiTaxed": -0.1832
      },
      {
       "from": 2.1,
       "to": 2.6,
-      "n": 1016,
-      "wins": 396,
-      "winRate": 0.3898,
-      "winRateLow": 0.3602,
-      "winRateHigh": 0.4201,
-      "avgPrice": 2.329,
-      "implied": 0.431,
-      "fair": 0.4036,
-      "roiAvg": -0.0968,
-      "roiBest": -0.047,
-      "roiTaxed": -0.2052
+      "n": 1024,
+      "wins": 401,
+      "winRate": 0.3916,
+      "winRateLow": 0.3622,
+      "winRateHigh": 0.4219,
+      "avgPrice": 2.33,
+      "implied": 0.4309,
+      "fair": 0.4035,
+      "roiAvg": -0.0924,
+      "roiBest": -0.0424,
+      "roiTaxed": -0.2013
      },
      {
       "from": 2.6,
       "to": 3.5,
-      "n": 2575,
+      "n": 2582,
       "wins": 786,
-      "winRate": 0.3052,
-      "winRateLow": 0.2878,
-      "winRateHigh": 0.3233,
+      "winRate": 0.3044,
+      "winRateLow": 0.287,
+      "winRateHigh": 0.3224,
       "avgPrice": 3.144,
-      "implied": 0.3201,
+      "implied": 0.32,
       "fair": 0.2969,
-      "roiAvg": -0.0493,
-      "roiBest": 0.0111,
-      "roiTaxed": -0.1634
+      "roiAvg": -0.0519,
+      "roiBest": 0.0084,
+      "roiTaxed": -0.1657
      },
      {
       "from": 3.5,
       "to": 6.0,
-      "n": 1658,
-      "wins": 373,
-      "winRate": 0.225,
-      "winRateLow": 0.2055,
-      "winRateHigh": 0.2457,
-      "avgPrice": 4.145,
-      "implied": 0.2459,
-      "fair": 0.2236,
-      "roiAvg": -0.0876,
-      "roiBest": -0.0148,
-      "roiTaxed": -0.1971
+      "n": 1666,
+      "wins": 376,
+      "winRate": 0.2257,
+      "winRateLow": 0.2063,
+      "winRateHigh": 0.2464,
+      "avgPrice": 4.143,
+      "implied": 0.246,
+      "fair": 0.2237,
+      "roiAvg": -0.0844,
+      "roiBest": -0.0115,
+      "roiTaxed": -0.1942
      },
      {
       "from": 6.0,
@@ -2796,7 +2811,7 @@
      "logloss_model": 0.6391427692391004,
      "logloss_market": 0.6156678639378266,
      "logloss_blend": 0.6156678639378266,
-     "brier_model": 0.4477050441704422,
+     "brier_model": 0.44770504417044216,
      "brier_market": 0.42714225102588366,
      "brier_blend": 0.42714225102588366
     },
@@ -2816,17 +2831,17 @@
     },
     "calib_raw": [
      {
-      "predicted": 0.16582771779470618,
+      "predicted": 0.16582771779470615,
       "observed": 0.26666666666666666,
       "count": 30
      },
      {
-      "predicted": 0.2548698139976741,
+      "predicted": 0.25486981399767406,
       "observed": 0.25833333333333336,
       "count": 120
      },
      {
-      "predicted": 0.35017916038906843,
+      "predicted": 0.3501791603890684,
       "observed": 0.35398230088495575,
       "count": 226
      },
@@ -2946,7 +2961,7 @@
      "logloss_model": 0.7195599034452265,
      "logloss_market": 0.6931471805599453,
      "logloss_blend": 0.6931471805599453,
-     "brier_model": 0.5248156707546433,
+     "brier_model": 0.5248156707546434,
      "brier_market": 0.5,
      "brier_blend": 0.5
     },
@@ -3048,7 +3063,7 @@
     },
     "hw_scale": 1.203,
     "tune": {
-     "logloss_model": 0.7214220841215075,
+     "logloss_model": 0.7214220841215079,
      "logloss_market": 0.6931471805599453,
      "logloss_blend": 0.6931471805599453,
      "brier_model": 0.526656023160236,
@@ -3056,10 +3071,10 @@
      "brier_blend": 0.5
     },
     "hold": {
-     "logloss_model": 0.7240260855924523,
+     "logloss_model": 0.7240260855924527,
      "logloss_market": 0.6931471805599454,
      "logloss_blend": 0.6931471805599454,
-     "brier_model": 0.5297503829287517,
+     "brier_model": 0.5297503829287521,
      "brier_market": 0.5,
      "brier_blend": 0.5
     },
@@ -3071,12 +3086,12 @@
     },
     "calib_raw": [
      {
-      "predicted": 0.3617655132668946,
+      "predicted": 0.36176551326689416,
       "observed": 0.5764705882352941,
       "count": 170
      },
      {
-      "predicted": 0.4527152868631465,
+      "predicted": 0.45271528686314644,
       "observed": 0.5116772823779193,
       "count": 471
      },
@@ -3086,7 +3101,7 @@
       "count": 471
      },
      {
-      "predicted": 0.6382344867331055,
+      "predicted": 0.6382344867331059,
       "observed": 0.4235294117647059,
       "count": 170
      }
@@ -3333,9 +3348,9 @@
   }
  },
  "cups": {
-  "cup_matches": 2639,
-  "teams": 673,
-  "domestic_matches": 26504,
+  "cup_matches": 2675,
+  "teams": 676,
+  "domestic_matches": 26661,
   "skipped": [],
   "validation": {
    "season": "2024/25 (wszystkie fazy, model z danych sprzed 1.07.2024)",
@@ -3345,44 +3360,44 @@
    "baseline": "częstości 1/X/2 z meczów pucharowych 2022-2024",
    "calibration": [
     {
-     "predicted": 0.067,
+     "predicted": 0.066,
      "observed": 0.038,
      "count": 52
     },
     {
-     "predicted": 0.164,
-     "observed": 0.205,
-     "count": 205
+     "predicted": 0.163,
+     "observed": 0.207,
+     "count": 203
     },
     {
      "predicted": 0.247,
-     "observed": 0.245,
-     "count": 511
+     "observed": 0.244,
+     "count": 516
     },
     {
-     "predicted": 0.343,
-     "observed": 0.337,
-     "count": 199
+     "predicted": 0.344,
+     "observed": 0.34,
+     "count": 200
     },
     {
-     "predicted": 0.444,
-     "observed": 0.5,
-     "count": 172
+     "predicted": 0.445,
+     "observed": 0.497,
+     "count": 167
     },
     {
-     "predicted": 0.547,
-     "observed": 0.441,
+     "predicted": 0.546,
+     "observed": 0.458,
      "count": 118
     },
     {
-     "predicted": 0.642,
-     "observed": 0.62,
-     "count": 71
+     "predicted": 0.643,
+     "observed": 0.597,
+     "count": 72
     },
     {
-     "predicted": 0.749,
-     "observed": 0.744,
-     "count": 39
+     "predicted": 0.748,
+     "observed": 0.763,
+     "count": 38
     }
    ]
   }
