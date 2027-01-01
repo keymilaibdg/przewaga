@@ -1,6 +1,6 @@
 # Backtest walk-forward i kalibracja (ETAP 5)
 
-Wygenerowano automatycznie: 2026-12-01T06:43:55Z (`python -m app.backtest run`, workflow „Backtest i kalibracja”). Nie edytować ręcznie.
+Wygenerowano automatycznie: 2027-01-01T05:23:15Z (`python -m app.backtest run`, workflow „Backtest i kalibracja”). Nie edytować ręcznie.
 
 ## Werdykt
 
@@ -30,47 +30,47 @@ Zanik czasowy (log-loss 1X2 na okresie strojenia): XI=0.001: 1,01023, XI=0.0019:
 
 ### Premier League
 
-Sezony: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026. Wiersze (rynek × mecz): strojenie 3984, test 1000. Źródła kursu referencyjnego: Avg, BFE, P, PS. Progi: min. EV 2%, maks. rozbieżność model–rynek 12%.
+Sezony: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026. Wiersze (rynek × mecz): strojenie 3984, test 1120. Źródła kursu referencyjnego: Avg, BFE, P, PS. Progi: min. EV 2%, maks. rozbieżność model–rynek 12%.
 
 | Rynek | Waga modelu | Skala niepewności | Log-loss: model / rynek / mieszanka (test) | Δ vs rynek (test) | P(lepszy) | Typy (test) | ROI (test) | Status |
 |---|---|---|---|---|---|---|---|---|
-| 1X2 / zwycięzca | 0,00 | 2,03 | 1,0454 / 1,0212 / 1,0212 | 0,00000 | 0,00 | 3 | -20,7% | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
-| suma (O/U) | 0,00 | 1,34 | 0,7067 / 0,6904 / 0,6904 | 0,00000 | 0,00 | 3 | -100,0% | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
+| 1X2 / zwycięzca | 0,00 | 2,03 | 1,0378 / 1,0181 / 1,0181 | 0,00000 | 0,00 | 3 | -20,7% | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
+| suma (O/U) | 0,00 | 1,34 | 0,7035 / 0,6887 / 0,6887 | 0,00000 | 0,00 | 3 | -100,0% | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
 
 - Strojenie: 10 typów, trafność 70,0%, średni kurs 2,17, ROI +51,7% (±34,4%), przy kursach średnich +41,0%, po podatku 12% +33,5%, CLV +2,8%, EV wobec linii zamknięcia +4,4%.
 - Test: 6 typów, trafność 16,7%, średni kurs 2,35, ROI -60,3% (±39,7%), przy kursach średnich -64,5%, po podatku 12% -65,1%, CLV +10,0%, EV wobec linii zamknięcia +6,7%.
 
 ### La Liga
 
-Sezony: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026. Wiersze (rynek × mecz): strojenie 4020, test 1036. Źródła kursu referencyjnego: Avg, BFE, P, PS. Progi: min. EV 2%, maks. rozbieżność model–rynek 12%.
+Sezony: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026. Wiersze (rynek × mecz): strojenie 4020, test 1104. Źródła kursu referencyjnego: Avg, BFE, P, PS. Progi: min. EV 2%, maks. rozbieżność model–rynek 12%.
 
 | Rynek | Waga modelu | Skala niepewności | Log-loss: model / rynek / mieszanka (test) | Δ vs rynek (test) | P(lepszy) | Typy (test) | ROI (test) | Status |
 |---|---|---|---|---|---|---|---|---|
-| 1X2 / zwycięzca | 0,00 | 0,91 | 0,9816 / 0,9566 / 0,9566 | 0,00000 | 0,00 | 1 | +200,0% | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
-| suma (O/U) | 0,00 | 1,13 | 0,6783 / 0,6611 / 0,6611 | 0,00000 | 0,00 | 0 | — | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
+| 1X2 / zwycięzca | 0,00 | 0,91 | 0,9746 / 0,9493 / 0,9493 | 0,00000 | 0,00 | 1 | +200,0% | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
+| suma (O/U) | 0,00 | 1,13 | 0,6737 / 0,6568 / 0,6568 | 0,00000 | 0,00 | 0 | — | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
 
 - Strojenie: 11 typów, trafność 45,5%, średni kurs 2,32, ROI +7,4% (±38,1%), przy kursach średnich -1,4%, po podatku 12% -5,5%, CLV +1,3%, EV wobec linii zamknięcia +3,3%.
 - Test: 1 typów, trafność 100,0%, średni kurs 3,00, ROI +200,0% (±—), przy kursach średnich +149,0%, po podatku 12% +164,0%, CLV +20,0%, EV wobec linii zamknięcia +16,9%.
 
 ### Bundesliga
 
-Sezony: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026. Wiersze (rynek × mecz): strojenie 3224, test 810. Źródła kursu referencyjnego: Avg, BFE, P, PS. Progi: min. EV 2%, maks. rozbieżność model–rynek 12%.
+Sezony: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026. Wiersze (rynek × mecz): strojenie 3224, test 864. Źródła kursu referencyjnego: Avg, BFE, P, PS. Progi: min. EV 2%, maks. rozbieżność model–rynek 12%.
 
 | Rynek | Waga modelu | Skala niepewności | Log-loss: model / rynek / mieszanka (test) | Δ vs rynek (test) | P(lepszy) | Typy (test) | ROI (test) | Status |
 |---|---|---|---|---|---|---|---|---|
-| 1X2 / zwycięzca | 0,00 | 0,89 | 1,0265 / 0,9617 / 0,9617 | 0,00000 | 0,00 | 1 | -100,0% | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
-| suma (O/U) | 0,00 | 1,04 | 0,6790 / 0,6327 / 0,6327 | 0,00000 | 0,00 | 0 | — | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
+| 1X2 / zwycięzca | 0,00 | 0,89 | 1,0249 / 0,9574 / 0,9574 | 0,00000 | 0,00 | 1 | -100,0% | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
+| suma (O/U) | 0,00 | 1,04 | 0,6787 / 0,6321 / 0,6321 | 0,00000 | 0,00 | 0 | — | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
 
 - Strojenie: 5 typów, trafność 60,0%, średni kurs 2,36, ROI +53,0% (±63,2%), przy kursach średnich +40,2%, po podatku 12% +34,6%, CLV +2,2%, EV wobec linii zamknięcia +5,1%.
 - Test: 1 typów, trafność 0,0%, średni kurs 3,00, ROI -100,0% (±—), przy kursach średnich -100,0%, po podatku 12% -100,0%, CLV +0,0%, EV wobec linii zamknięcia +14,7%.
 
 ### Ekstraklasa
 
-Sezony: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026. Wiersze (rynek × mecz): strojenie 1553, test 439. Źródła kursu referencyjnego: AvgC, BFEC, PSC. Progi: min. EV 2%, maks. rozbieżność model–rynek 12%.
+Sezony: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026. Wiersze (rynek × mecz): strojenie 1553, test 468. Źródła kursu referencyjnego: AvgC, BFEC, PSC. Progi: min. EV 2%, maks. rozbieżność model–rynek 12%.
 
 | Rynek | Waga modelu | Skala niepewności | Log-loss: model / rynek / mieszanka (test) | Δ vs rynek (test) | P(lepszy) | Typy (test) | ROI (test) | Status |
 |---|---|---|---|---|---|---|---|---|
-| 1X2 / zwycięzca | 0,00 | 0,95 | 1,0802 / 1,0465 / 1,0465 | 0,00000 | 0,00 | 4 | +73,5% | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
+| 1X2 / zwycięzca | 0,00 | 0,95 | 1,0780 / 1,0433 / 1,0433 | 0,00000 | 0,00 | 4 | +73,5% | ⏳ w walidacji optymalna waga modelu 0.00 — rynek bez marży prognozuje lepiej |
 
 - Strojenie: 49 typów, trafność 38,8%, średni kurs 2,43, ROI -5,6% (±17,4%), przy kursach średnich -15,7%, po podatku 12% -16,9%, CLV +0,0%, EV wobec linii zamknięcia +7,4%.
 - Test: 4 typów, trafność 75,0%, średni kurs 2,38, ROI +73,5% (±59,8%), przy kursach średnich +62,2%, po podatku 12% +52,7%, CLV +0,0%, EV wobec linii zamknięcia +9,5%.
@@ -94,20 +94,20 @@ Kontrola rozkładu (test): w ±1σ różnicy punktów 69%, sumy 69% (oczekiwane 
 
 ## Puchary (Liga Mistrzów, Liga Europy): ratingi międzyligowe
 
-Model łączny: 26661 meczów ligowych z 21 lig krajowych (football-data.co.uk) + 2675 meczów pucharowych (API-Football 2022–2024 i bieżący sezon z bazy), 676 drużyn.
+Model łączny: 26961 meczów ligowych z 21 lig krajowych (football-data.co.uk) + 2711 meczów pucharowych (API-Football 2022–2024 i bieżący sezon z bazy), 676 drużyn.
 
-Test: 2024/25 (wszystkie fazy, model z danych sprzed 1.07.2024), 461 meczów z drużynami o wystarczającej historii. Log-loss 1X2: model **0,9921**, punkt odniesienia (częstości 1/X/2 z meczów pucharowych 2022-2024) 1,0350.
+Test: 2024/25 (wszystkie fazy, model z danych sprzed 1.07.2024), 461 meczów z drużynami o wystarczającej historii. Log-loss 1X2: model **0,9915**, punkt odniesienia (częstości 1/X/2 z meczów pucharowych 2022-2024) 1,0350.
 
 | Prognoza (średnio) | Wynik (częstość) | Liczba |
 |---|---|---|
-| 7% | 4% | 52 |
-| 16% | 21% | 203 |
-| 25% | 24% | 516 |
-| 34% | 34% | 200 |
-| 44% | 50% | 167 |
-| 55% | 46% | 118 |
-| 64% | 60% | 72 |
-| 75% | 76% | 38 |
+| 7% | 4% | 51 |
+| 16% | 20% | 203 |
+| 25% | 24% | 519 |
+| 34% | 35% | 196 |
+| 44% | 49% | 172 |
+| 55% | 46% | 117 |
+| 64% | 61% | 70 |
+| 75% | 74% | 39 |
 
 Darmowe źródła nie mają historii kursów pucharowych, więc przewagi nad rynkiem nie da się jeszcze sprawdzić: model jest pokazywany w aplikacji, typy pozostają wyłączone, a kursy zbierane codziennie posłużą do walidacji.
 
@@ -120,7 +120,7 @@ Typ = najlepszy kurs rynku co najmniej 3% powyżej kursu uczciwego (kurs referen
 | Premier League | 239 | 38,1% | 3,08 | +8,1% (±9,5%) | -4,8% | +3,9% | 11 / +5,7% |
 | La Liga | 288 | 33,3% | 3,16 | +0,9% (±8,7%) | -11,2% | +4,3% | 8 / -12,8% |
 | Bundesliga | 231 | 31,6% | 3,32 | +2,8% (±10,3%) | -9,5% | +3,4% | 10 / -30,3% |
-| Ekstraklasa | 305 | 38,7% | 2,84 | +4,8% (±8,0%) | -7,8% | +5,2% | 26 / -3,5% |
+| Ekstraklasa | 306 | 38,9% | 2,83 | +5,1% (±7,9%) | -7,5% | +5,2% | 27 / +0,3% |
 
 NBA: archiwum ma jeden kurs na mecz (konsensus), więc trybu rynkowego nie da się sprawdzić na historii — w aplikacji działa na bieżących kursach wielu bukmacherów.
 
@@ -128,47 +128,47 @@ NBA: archiwum ma jeden kurs na mecz (konsensus), więc trybu rynkowego nie da si
 
 Wszystkie mecze z kursami (bez modelu). Kurs średni rynku przed meczem; „wygrane” = jak często selekcja w tym przedziale kursu faktycznie wygrała; zwrot = wynik obstawiania każdej takiej selekcji po 1 zł.
 
-**Premier League** (2780 meczów, football-data.co.uk, kurs średni przed meczem):
+**Premier League** (2840 meczów, football-data.co.uk, kurs średni przed meczem):
 
 | Kurs | Liczba | Wygrane (95% przedział) | Zakładał kurs | bez marży | Zwrot przy kursie średnim | przy najlepszym | po podatku 12% |
 |---|---|---|---|---|---|---|---|
 | 1,01–1,15 | 49 | 87,8% (76%–94%) | 90,1% | 87,0% | -2,7% | -0,7% | -14,4% |
-| 1,15–1,25 | 127 | 79,5% (72%–86%) | 83,6% | 80,6% | -5,1% | -2,9% | -16,5% |
-| 1,25–1,35 | 159 | 72,3% (65%–79%) | 77,1% | 74,3% | -6,2% | -3,9% | -17,4% |
-| 1,35–1,45 | 211 | 68,7% (62%–75%) | 71,8% | 69,1% | -4,2% | -1,6% | -15,7% |
-| 1,45–1,60 | 296 | 67,6% (62%–73%) | 65,8% | 63,4% | +2,5% | +5,4% | -9,8% |
-| 1,60–1,80 | 430 | 55,4% (51%–60%) | 59,1% | 56,9% | -5,9% | -3,3% | -17,2% |
+| 1,15–1,25 | 128 | 79,7% (72%–86%) | 83,6% | 80,6% | -4,9% | -2,6% | -16,3% |
+| 1,25–1,35 | 161 | 72,7% (65%–79%) | 77,1% | 74,3% | -5,7% | -3,4% | -17,0% |
+| 1,35–1,45 | 216 | 68,1% (62%–74%) | 71,8% | 69,1% | -5,2% | -2,5% | -16,5% |
+| 1,45–1,60 | 304 | 67,4% (62%–72%) | 65,8% | 63,3% | +2,4% | +5,2% | -9,9% |
+| 1,60–1,80 | 441 | 55,3% (51%–60%) | 59,1% | 56,9% | -6,0% | -3,4% | -17,3% |
 
-**La Liga** (2798 meczów, football-data.co.uk, kurs średni przed meczem):
+**La Liga** (2832 meczów, football-data.co.uk, kurs średni przed meczem):
 
 | Kurs | Liczba | Wygrane (95% przedział) | Zakładał kurs | bez marży | Zwrot przy kursie średnim | przy najlepszym | po podatku 12% |
 |---|---|---|---|---|---|---|---|
-| 1,01–1,15 | 20 | 90,0% (70%–97%) | 89,8% | 86,9% | +0,1% | +2,1% | -11,9% |
-| 1,15–1,25 | 98 | 84,7% (76%–90%) | 83,5% | 80,2% | +1,5% | +3,9% | -10,7% |
-| 1,25–1,35 | 118 | 74,6% (66%–82%) | 77,0% | 74,0% | -3,2% | -0,6% | -14,8% |
-| 1,35–1,45 | 156 | 78,2% (71%–84%) | 71,7% | 69,0% | +9,2% | +12,5% | -3,9% |
-| 1,45–1,60 | 249 | 70,3% (64%–76%) | 65,9% | 63,5% | +6,6% | +9,9% | -6,2% |
-| 1,60–1,80 | 419 | 56,3% (52%–61%) | 59,1% | 56,9% | -4,7% | -1,8% | -16,2% |
+| 1,01–1,15 | 23 | 91,3% (73%–98%) | 89,8% | 86,9% | +1,7% | +3,6% | -10,5% |
+| 1,15–1,25 | 100 | 85,0% (77%–91%) | 83,5% | 80,2% | +1,8% | +4,2% | -10,4% |
+| 1,25–1,35 | 119 | 74,0% (65%–81%) | 77,0% | 74,0% | -4,0% | -1,5% | -15,5% |
+| 1,35–1,45 | 160 | 78,1% (71%–84%) | 71,6% | 68,9% | +9,1% | +12,4% | -4,0% |
+| 1,45–1,60 | 253 | 70,4% (64%–76%) | 65,9% | 63,5% | +6,8% | +10,0% | -6,0% |
+| 1,60–1,80 | 424 | 56,6% (52%–61%) | 59,1% | 56,9% | -4,2% | -1,3% | -15,7% |
 
-**Bundesliga** (2241 meczów, football-data.co.uk, kurs średni przed meczem):
+**Bundesliga** (2268 meczów, football-data.co.uk, kurs średni przed meczem):
 
 | Kurs | Liczba | Wygrane (95% przedział) | Zakładał kurs | bez marży | Zwrot przy kursie średnim | przy najlepszym | po podatku 12% |
 |---|---|---|---|---|---|---|---|
 | 1,01–1,15 | 51 | 82,3% (70%–90%) | 90,8% | 87,4% | -9,2% | -7,0% | -20,1% |
-| 1,15–1,25 | 112 | 78,6% (70%–85%) | 83,5% | 80,1% | -5,7% | -3,1% | -17,0% |
-| 1,25–1,35 | 112 | 69,6% (61%–77%) | 77,3% | 74,1% | -9,8% | -7,2% | -20,6% |
-| 1,35–1,45 | 153 | 77,1% (70%–83%) | 71,7% | 68,9% | +7,4% | +10,6% | -5,5% |
-| 1,45–1,60 | 223 | 62,8% (56%–69%) | 65,8% | 63,2% | -4,7% | -1,8% | -16,2% |
-| 1,60–1,80 | 319 | 57,0% (52%–62%) | 59,0% | 56,6% | -3,2% | -0,2% | -14,8% |
+| 1,15–1,25 | 113 | 78,8% (70%–85%) | 83,5% | 80,1% | -5,5% | -2,9% | -16,8% |
+| 1,25–1,35 | 114 | 70,2% (61%–78%) | 77,2% | 74,1% | -9,1% | -6,5% | -20,0% |
+| 1,35–1,45 | 154 | 77,3% (70%–83%) | 71,7% | 68,9% | +7,6% | +10,8% | -5,3% |
+| 1,45–1,60 | 226 | 62,8% (56%–69%) | 65,8% | 63,2% | -4,7% | -1,8% | -16,1% |
+| 1,60–1,80 | 324 | 57,1% (52%–62%) | 59,0% | 56,6% | -3,1% | -0,2% | -14,8% |
 
-**Ekstraklasa** (2199 meczów, football-data.co.uk, kurs średni przed meczem (zamknięcie)):
+**Ekstraklasa** (2228 meczów, football-data.co.uk, kurs średni przed meczem (zamknięcie)):
 
 | Kurs | Liczba | Wygrane (95% przedział) | Zakładał kurs | bez marży | Zwrot przy kursie średnim | przy najlepszym | po podatku 12% |
 |---|---|---|---|---|---|---|---|
 | 1,25–1,35 | 47 | 70,2% (56%–81%) | 76,5% | 72,9% | -8,2% | -4,5% | -19,2% |
-| 1,35–1,45 | 63 | 68,2% (56%–78%) | 71,4% | 67,7% | -4,7% | -0,5% | -16,1% |
-| 1,45–1,60 | 163 | 60,7% (53%–68%) | 65,6% | 62,1% | -7,4% | -3,9% | -18,5% |
-| 1,60–1,80 | 291 | 56,0% (50%–62%) | 58,9% | 55,9% | -5,0% | -0,7% | -16,4% |
+| 1,35–1,45 | 64 | 68,8% (57%–79%) | 71,4% | 67,7% | -4,0% | +0,2% | -15,5% |
+| 1,45–1,60 | 165 | 60,6% (53%–68%) | 65,6% | 62,1% | -7,6% | -4,1% | -18,7% |
+| 1,60–1,80 | 295 | 55,9% (50%–61%) | 58,9% | 55,9% | -5,1% | -0,8% | -16,5% |
 
 **NBA** (4300 meczów, sportsbookreviewsonline, moneyline zamknięcia):
 
